@@ -33,7 +33,7 @@
 |          |       |       |                                                                                 | [[https://swcarpentry.github.io/git-novice/12-citation/index.html][12 - Citation]]                      | Nikoleta          |
 |          |       |       |                                                                                 | [[https://swcarpentry.github.io/git-novice/13-hosting/index.html][13 - Hosting]]                       | Nikoleta          |
 |          |       |       |                                                                                 |                                    |                   |
-| March 27 | 09:00 | 09:15 | Welcome, Introduction                                                           |                                    |                   |
+| March 26 | 09:00 | 09:15 | Welcome, Introduction                                                           |                                    |                   |
 |          | 09:15 | 10:30 | Plotting and Programming in Python                                              | [[http://swcarpentry.github.io/python-novice-gapminder/01-run-quit/index.html][1 - Running and Quitting]]           | Carsten           |
 |          |       |       |                                                                                 | [[http://swcarpentry.github.io/python-novice-gapminder/02-variables/index.html][2 - Variables and Assignment]]       | Carsten           |
 |          |       |       |                                                                                 | [[http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion/index.html][3 - Data Types and Type Conversion]] | Carsten           |
@@ -46,7 +46,7 @@
 |          | 15:00 | 15:30 | Break                                                                           |                                    |                   |
 |          | 15:30 | 17:00 | Plotting and Programming with Python                                            | [[http://swcarpentry.github.io/python-novice-gapminder/09-plotting/index.html][8 - Plotting]]                       | Nikoleta          |
 |          |       |       |                                                                                 |                                    |                   |
-| March 28 | 09:00 | 09:15 | Welcome back, Recap                                                             |                                    |                   |
+| March 27 | 09:00 | 09:15 | Welcome back, Recap                                                             |                                    |                   |
 |          |  9:15 | 10:30 | Plotting and Programming with Python                                            | [[http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html][9 - Lists]]                          | Nikoleta          |
 |          |       |       |                                                                                 | [[http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html][10 - For loops]]                     | Nikoleta          |
 |          |       |       |                                                                                 | [[http://swcarpentry.github.io/python-novice-gapminder/13-conditionals/index.html][11 - Conditionals]]                  | Nikoleta          |
