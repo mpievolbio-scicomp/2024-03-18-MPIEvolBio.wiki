@@ -1,0 +1,12 @@
+* List of markup elements and meaning
+
+- Command: ~ls~
+- Command with optional arguments: ~ls [DIR]~
+- Directory or filename: =/home/=, =~/Desktop=, =pentone.pdb=. Sometimes //usr/lib//, /textfile.txt/ is used
+- code or command line sequence
+  #+begin_example shell
+  for i in 0 1 2
+  do
+      echo $i
+  done
+  #+end_example
