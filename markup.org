@@ -1,5 +1,6 @@
 * List of markup elements and meaning
 
+- Hyperlinks: [[https://pad.gwdg.de/GTpjLT2dQUypDnl0LCG1tA#][https://pad.gwdg.de/GTpjLT2dQUypDnl0LCG1tA#]], [[https://pad.gwdg.de/GTpjLT2dQUypDnl0LCG1tA#][our pad]]
 - Command: ~ls~
 - Command with optional arguments: ~ls [DIR]~
 - Directory or filename: =/home/=, =~/Desktop=, =pentone.pdb=. Sometimes //usr/lib//, /textfile.txt/ is used
@@ -10,3 +11,9 @@
       echo $i
   done
   #+end_example
+
+- Key or key combinations
+  - |Enter|: the keyboard key marked "Enter"
+  - |A|: The keyboard letter key marked "A" (but without the Shift key!)
+  - |Shift-A|: Press and hold the "Shift" key, press and release the "A" key, release the "Shift key".
+  - |CTRL-X|: Press and hold the "CTRL" key, press and release the "X" key, release the "CTRL".

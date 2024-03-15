@@ -15,12 +15,12 @@ A filesystem is a hierarchy of directories (a.k.a "folders"). A directory can co
 The filesystem can be seen as a tree, where directories are the branches and files are the leaves.
 * Filesystem conventions differ among operating systems
 
-| OS      | path separator | root dir | user home dir       |
-|---------+----------------+----------+---------------------|
-| Windows | "\"            | C:\      | C:\Users\<username> |
-| Mac     | "/"            | /        | /Users/<username>   |
-| Linux   | "/"            | /        | /home/<username>    |
-|         |                |          |                     |
+| OS      | path separator | root dir | user home dir |
+|---------+----------------+----------+---------------  |
+| Windows | \              | C:\      | C:\Users\Me   |
+| Mac     | /              | /        | /Users/Me     |
+| Linux   | /              | /        | /home/me      |
+|         |                |          |               |
 
 * Find out where we are: ~pwd~
 ~pwd~ = print working directory
@@ -30,11 +30,11 @@ $ pwd
 #+end_example
 
 ** Exercise
-*** Assignment
+*** Task
 Execute the ~pwd~ command and observe the response. Why are the responses different between users, between computers,
 and between operating systems?
 
-*** Answer
+*** Solution
 
 
 * What's inside the current working directory? ~ls~
@@ -55,11 +55,11 @@ clear
 You can scroll through the command history by typing the [arrow up] and [arrow down] buttons.
 
 ** Exercise
-*** Assignments
+*** Tasks
 - Type ~ls -F~ and ~pwd~ a few times until you reached the bottom of your terminal window.
 - Clear the terminal (how?).
 - Use your arrow keys to get back the 3rd last command.
-- Hit [Enter] to execute it again.
+- Hit |Enter| to execute it again.
 - Observe that the repeated command is now appended to the history list.
 - What does the command ~history~ return?
 
@@ -77,7 +77,7 @@ $ ls --help
 - What happens if you pass an option that does not exist (e.g. ~ls -j~)?
 - Which option(s) do you have to pass to ~ls~ to print the directory content sorted by the last modification date in
   reverse order?
-*** Answer
+*** Solution
 
 ** ~man~ pages
 More extensive documentation is given by running (this may not work on windows)
@@ -86,10 +86,10 @@ $ man ls
 #+end_example
 
 To navigate the man pages:
-- [arrow up, arrow down]: Move line up/down
-- Search for character or word: [/] then enter search string
-- [N] for next search result, [Shift+N] for previous result.
-- [Q]: quit the man page.
+- |arrow up|, |arrow down|: Move line up/down
+- Search for character or word: |/| then enter search string
+- [N] for next search result, |Shift-N| for previous result.
+- |Q|: quit the man page.
 
 * Listing other directory content
 Enter
@@ -113,17 +113,17 @@ $ cd exercise-data
 #+end_example
 
 ** Exercise
-*** Assignments:
+*** Tasks:
 - Utilize the commands ~ls~, ~pwd~, and ~cd~ to list content, localize and navigate your filesystem.
 - Navigate to the root of your file system.
 - Where does a ~cd~ (without argument) take you?
 - Where does a ~cd ~/Desktop~ take you?
-- Navigate to /~/Desktop/. Enter ~cd ..~. Where are you now?
+- Navigate to =~/Desktop/=. Enter ~cd ..~. Where are you now?
 - Enter ~cd Desktop/shell-lesson-data~.
   Now enter ~cd -~. Where are you now?
 - Where does another ~cd -~ take you?
 
-*** Answers:
+*** Solutions:
 
 
 * Hidden stuff
@@ -138,43 +138,43 @@ are often configurations that would otherwise clutter the directory listing maki
 interesting content.
 
 * Absolute and relative paths
-- Absolute path: //home/Nelle/Desktop//
-- Relative path: /Desktop/shell-lesson-data/ (relative to the current working directory).
+- Absolute path: =/home/Nelle/Desktop/=
+- Relative path: =/Desktop/shell-lesson-data/= (relative to the current working directory).
 
 ** Exercise
-*** Assignments
-Starting from /Users/nelle/data, which of the following commands could Nelle use to navigate to her home directory, which is /Users/nelle?
+*** Tasks
+Starting from =/Users/nelle/data=, which of the following commands could Nelle use to navigate to her home directory, which is =/Users/nelle==?
 
-1. cd .
-2. cd /
-3. cd /home/nelle
-4. cd ../..
-5. cd ~
-6. cd home
-7. cd ~/data/..
-8. cd
-9. cd ..
+1. ~cd .~
+2. ~cd /~
+3. ~cd /home/nelle~
+4. ~cd ../..~
+5. ~cd ~~
+6. ~cd home~
+7. ~cd ~/data/..~
+8. ~cd~
+9. ~cd ..~
 
-*** Answers
+*** Solutions
 
 * Relative path resolution
 ** Exercise
-*** Assignment
-Using the filesystem diagram below, if pwd displays /Users/thing, what will ls -F ../backup display?
+*** Task
+Using the filesystem diagram below, if ~pwd~ displays =/Users/thing=, what will ~ls -F ../backup~ display?
 
-1. ../backup: No such file or directory
-2. 2012-12-01 2013-01-08 2013-01-27
-3. 2012-12-01/ 2013-01-08/ 2013-01-27/
-4. original/ pnas_final/ pnas_sub/
+1. ~../backup: No such file or directory~
+2. ~2012-12-01 2013-01-08 2013-01-27~
+3. ~2012-12-01/ 2013-01-08/ 2013-01-27/~
+4. ~original/ pnas_final/ pnas_sub/~
 
 
 [[file:img/2024-03-14_11-24-54_screenshot.png]]
 
-*** Answer
+*** Solution
 
 * ~ls~ reading comprehension
 ** Exercise
-*** Assignment
+*** Task
 Using the filesystem diagram below, if pwd displays /Users/backup, and -r tells
 ls to display things in reverse order, what command(s) will result in the
 following output:
@@ -199,7 +199,7 @@ can be broken down as
 #+DOWNLOADED: screenshot @ 2024-03-14 11:29:18
 [[file:img/2024-03-14_11-29-18_screenshot.png]]
 
-- [space] mandatory between parts (~ls-F~ does not exist)
+- |space| mandatory between parts (~ls-F~ does not exist)
 - capitalization matters
 
 * Nelle's Pipeline: Organizing files
@@ -211,11 +211,11 @@ can be broken down as
     - Information is stored in files, which are stored in directories (folders).
     - Directories can also store other directories, which then form a directory tree.
     - ~pwd~ prints the user’s current working directory.
-    - ~ls <path>~ prints a listing of a specific file or directory; ls on its own lists the current working directory.
-    - ~cd <path>~ changes the current working directory.
+    - ~ls PATH~ prints a listing of a specific file or directory; ls on its own lists the current working directory.
+    - ~cd PATH~ changes the current working directory.
     - Most commands take options that begin with a single -.
     - Directory names in a path are separated with / on Unix, but \ on Windows.
-    - / on its own is the root directory of the whole file system.
+    - =/= on its own is the root directory of the whole file system.
     - An absolute path specifies a location from the root of the file system.
     - A relative path specifies a location starting from the current location.
-    - . on its own means ‘the current directory’; .. means ‘the directory above the current one’.
+    - =.= on its own means ‘the current directory’; =..= means ‘the directory above the current one’.

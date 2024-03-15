@@ -34,20 +34,20 @@
     * open your shell
     * Windows: Start->git bash
     * Mac: Terminal
-    * Linux: ctrl-alt-t or Alt-F2 "gnome-terminal"
+    * Linux: |CTRL-ALT-T| or |ALT-F2| "gnome-terminal"
 * The prompt
     * ">" or "$" or combinations of these plus hostname, username, current directory, ...
     * do not type the prompt when entering commands
 * Our first shell command: ~ls~
 ** enter
   #+begin_example shell
-  $ ls [Enter]
+  $ ls |Enter|
   #+end_example
     * what happens?
 
 ** enter
 #+begin_example shell
-$ ks [Enter]
+$ ks |Enter|
 #+end_example
     * what happens?
 

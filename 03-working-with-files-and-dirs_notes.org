@@ -15,7 +15,7 @@ $ pwd
 /home/<user>/Desktop/shell-lesson-data
 #+end_example
 
-** Navigate to /exercise-data/writing/
+** Navigate to =exercise-data/writing=
 
 #+begin_example shell
 $ cd exercise-data/writing/
@@ -53,15 +53,15 @@ $ mkdir -p ../project/data ../project/results
 
 ** Exercise
 *** Tasks
-- Navigate to /~/Desktop/shell-lesson-data/exercise-data/writing/
-- Create the directories /~/Desktop/shell-lesson-data/exercise-data/writing/thesis/,
-  /~/Desktop/shell-lesson-data/exercise-data/project/data/, and
-  /~/Desktop/shell-lesson-data/exercise-data/project/results/
+- Navigate to =~/Desktop/shell-lesson-data/exercise-data/writing/=
+- Create the directories =~/Desktop/shell-lesson-data/exercise-data/writing/thesis/=,
+  =~/Desktop/shell-lesson-data/exercise-data/project/data/=,  and
+  =~/Desktop/shell-lesson-data/exercise-data/project/results/=.
 - Consult the ~ls~ help to find out how to list nested directories Recursively ;).
-- List the content of /~/Desktop/shell-lesson-data/exercise-data/writing/ recursively.
+- List the content of =~/Desktop/shell-lesson-data/exercise-data/writing/= recursively.
 
 * Shell vs. File Explorer
-- Open your systems graphical file explorer and create a new directory /~/Desktop/shell-lesson-data/exercise-data/writing/paper/ .
+- Open your systems graphical file explorer and create a new directory =~/Desktop/shell-lesson-data/exercise-data/writing/paper/= .
 - Confirm in your shell that the directory is created and is empty.
 - Remove the directory in the file explorer.
 - Confirm that it's gone in the shell.
@@ -79,7 +79,7 @@ Another great advantage of the shell is that it has a built-in editor (actually,
 
 
 ** Starting nano
-Navigate to the /writing/thesis/ directory created above.
+Navigate to the =writing/thesis/= directory created above.
 #+begin_example shell
 $ pwd
 
@@ -117,7 +117,7 @@ Remove the last created file.
 
 ** Filenames
 - A filename typically has two parts: The name proper and the filename *extension*. The extension is what follows
-the last "." of the filename. Example: /thesis.txt/: Filename "thesis", extension "txt".
+the last "." of the filename. Example: =thesis.txt=: Filename "thesis", extension "txt".
 - It is good practise to use certain extensions for certain filenames. Examples:
   "txt" for plain text, "csv" for comma separated values, "pdf" for portable
   document format files, "mp3" for music files, etc. .... But filename
@@ -140,7 +140,7 @@ the last "." of the filename. Example: /thesis.txt/: Filename "thesis", extensio
 
 ** Exercise
 *** Task
-- Rename the file "draft.txt" to "quotes.txt".
+- Rename the file =draft.txt= to =quotes.txt=.
 - Confirm with ~ls~.
 * Moving to directories
 - If "new" in above example is a directory, "old" will be moved into that directory.
@@ -151,7 +151,7 @@ $ mv thesis/quotes.txt .
 
 ** Exercise
 *** After running the following commands, Nelle realizes that she put the files
-    sucrose.dat and maltose.dat into the wrong folder. The files should have
+    =sucrose.dat= and =maltose.dat= into the wrong folder. The files should have
     been placed in the raw folder.
 #+begin_example
 $ ls -F
@@ -199,7 +199,7 @@ commands could you use to do so?
 *** Solution
 
 * Removing files and directories
-- Let's tidy up the /writing/ directory by removing the file /quotes.txt/:
+- Let's tidy up the =writing= directory by removing the file =quotes.txt=
 #+begin_example shell
 $ rm quotes.txt
 #+end_example
@@ -218,7 +218,7 @@ How can you remove a directory Recursively?
 *** Solution
 
 *** Task
-For this exercise, you can test the commands in the shell-lesson-data/exercise-data directory.
+For this exercise, you can test the commands in the =shell-lesson-data/exercise-data/= directory.
 
 In the example below, what does cp do when given several filenames and a directory name?
 
@@ -362,7 +362,7 @@ $ ls -F
 analyzed/  fructose.dat    raw/   sucrose.dat
 #+end_src
 
-The fructose.dat and sucrose.dat files contain output from her data analysis.
+The =fructose.dat= and =sucrose.dat= files contain output from her data analysis.
 What command(s) covered in this lesson does she need to run so that the commands
 below will produce the output shown?
 
@@ -384,10 +384,10 @@ fructose.dat    sucrose.dat
 You’re starting a new experiment and would like to duplicate the directory
 structure from your previous experiment so you can add new data.
 
-Assume that the previous experiment is in a folder called 2016-05-18, which
+Assume that the previous experiment is in a folder called =2016-05-18/=, which
 contains a data folder that in turn contains folders named raw and processed
 that contain data files. The goal is to copy the folder structure of the
-2016-05-18 folder into a folder called 2016-05-20 so that your final directory
+=2016-05-18/= folder into a folder called =2016-05-20/= so that your final directory
 structure looks like this:
 
 2016-05-20/
