@@ -1,0 +1,21 @@
+#+title: Introduction Notes
+* Welcome
+- Carpentries
+- Code of Conduct
+- [[file:Schedule.org][Schedule]]
+* Pad
+
+#+DOWNLOADED: https://pad.gwdg.de/uploads/e112ad98-b2b0-406d-823f-ed9af6285fe4.png @ 2024-03-15 14:05:47
+[[file:img/Pad/2024-03-15_14-05-47_e112ad98-b2b0-406d-823f-ed9af6285fe4.png]]
+
+* Breaks
+- Coffee, Tea, Cookies, Fruits provided
+- If need to leave the room, please do so silently
+* Credit points
+- IMPRS Students get one point per full day of attendance
+- Please sign the attendance list
+* Surveys
+- please fill the surveys!
+- links are on the workshop website
+- pre workshop survey
+- post workshop survey
