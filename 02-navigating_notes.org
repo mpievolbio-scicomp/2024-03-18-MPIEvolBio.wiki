@@ -2,25 +2,31 @@
 * Questions
     - How can I move around on my computer?
     - How can I see what files and directories I have?
-    - How can I specify the location of a file or directory on my computer?
+    - How can I specify the location of a file or directory
+      on my computer?
 * Objectives
-    - Explain the similarities and differences between a file and a directory.
-    - Translate an absolute path into a relative path and vice versa.
-    - Construct absolute and relative paths that identify specific files and directories.
-    - Use options and arguments to change the behaviour of a shell command.
-    - Demonstrate the use of tab completion and explain its advantages.
+    - Explain the similarities and differences between a
+      file and a directory.
+    - Translate an absolute path into a relative path and
+      vice versa.
+    - Construct absolute and relative paths that identify
+      specific files and directories.
+    - Use options and arguments to change the behaviour of a
+      shell command.
+    - Demonstrate the use of tab completion and explain its
+      advantages.
 * What is the file system?
-Used to be clear for computer users but with advent of tablets, not so obvious anymore.
-A filesystem is a hierarchy of directories (a.k.a "folders"). A directory can contain other folders or files.
-The filesystem can be seen as a tree, where directories are the branches and files are the leaves.
+Used to be clear for computer users but with advent of
+tablets, not so obvious anymore. A filesystem is a hierarchy
+of directories (a.k.a "folders"). A directory can contain
+other folders or files. The filesystem can be seen as a
+tree, where directories are the branches and files are the
+leaves.
 * Filesystem conventions differ among operating systems
 
-| OS      | path separator | root dir | user home dir |
-|---------+----------------+----------+---------------  |
 | Windows | \              | C:\      | C:\Users\Me   |
-| Mac     | /              | /        | /Users/Me     |
+| Mac     | /Users/Me      | /        | /Users/Me     |
 | Linux   | /              | /        | /home/me      |
-|         |                |          |               |
 
 * Find out where we are: ~pwd~
 ~pwd~ = print working directory
@@ -31,7 +37,8 @@ $ pwd
 
 ** Exercise
 *** Task
-Execute the ~pwd~ command and observe the response. Why are the responses different between users, between computers,
+Execute the ~pwd~ command and observe the response. Why are
+the responses different between users, between computers,
 and between operating systems?
 
 *** Solution
@@ -51,36 +58,44 @@ and between operating systems?
 clear
 #+end_example
 
-* But now I can't see previous commands anymore? Bring them back please!
+* But now I can't see previous commands anymore? Bring them
+  back please!
 You can scroll through the command history by typing the [arrow up] and [arrow down] buttons.
 
 ** Exercise
 *** Tasks
-- Type ~ls -F~ and ~pwd~ a few times until you reached the bottom of your terminal window.
+- Type ~ls -F~ and ~pwd~ a few times until you reached the
+  bottom of your terminal window.
 - Clear the terminal (how?).
 - Use your arrow keys to get back the 3rd last command.
 - Hit |Enter| to execute it again.
-- Observe that the repeated command is now appended to the history list.
+- Observe that the repeated command is now appended to the
+  history list.
 - What does the command ~history~ return?
 
 *** Solutions
 
 * Help is always near
-The ~ls~ command has many more options. To find out about them, run
+The ~ls~ command has many more options. To find out about
+them, run
 #+begin_example
 $ ls --help
 #+end_example
 
 ** Exercise:
 *** Questions
-- Why are there often two ways to pass an option (one with a single "-", one with a double "--")?
-- What happens if you pass an option that does not exist (e.g. ~ls -j~)?
-- Which option(s) do you have to pass to ~ls~ to print the directory content sorted by the last modification date in
+- Why are there often two ways to pass an option (one with a
+  single "-", one with a double "--")?
+- What happens if you pass an option that does not exist
+  (e.g. ~ls -j~)?
+- Which option(s) do you have to pass to ~ls~ to print the
+  directory content sorted by the last modification date in
   reverse order?
 *** Solution
 
 ** ~man~ pages
-More extensive documentation is given by running (this may not work on windows)
+More extensive documentation is given by running (this may
+not work on windows)
 #+begin_example
 $ man ls
 #+end_example
@@ -102,25 +117,26 @@ ls -F Desktop/shell-lesson-data
 #+end_example
 
 
-Passing a directory (path) to ~ls~ lists the content of that directory.
+Passing a directory (path) to ~ls~ lists the content of that
+directory.
 
 * Ok so I know what's inside! But how do I get there? ~cd~
 
 #+begin_example shell
-$ cd Desktop
-$ cd shell-lesson-data
-$ cd exercise-data
+$ cd Desktop $ cd shell-lesson-data $ cd exercise-data
 #+end_example
 
 ** Exercise
 *** Tasks:
-- Utilize the commands ~ls~, ~pwd~, and ~cd~ to list content, localize and navigate your filesystem.
+- Utilize the commands ~ls~, ~pwd~, and ~cd~ to list
+  content, localize and navigate your filesystem.
 - Navigate to the root of your file system.
 - Where does a ~cd~ (without argument) take you?
 - Where does a ~cd ~/Desktop~ take you?
-- Navigate to =~/Desktop/=. Enter ~cd ..~. Where are you now?
-- Enter ~cd Desktop/shell-lesson-data~.
-  Now enter ~cd -~. Where are you now?
+- Navigate to =~/Desktop/=. Enter ~cd ..~. Where are you
+  now?
+- Enter ~cd Desktop/shell-lesson-data~. Now enter ~cd -~.
+  Where are you now?
 - Where does another ~cd -~ take you?
 
 *** Solutions:
@@ -132,18 +148,23 @@ $ cd exercise-data
   #+begin_example shell
   $ ls -a -F
   #+end_example
-The "-a~ option instructs ~ls~ to also list "hidden" files and directories.
-Hidden files or directories start with a "."  and are normally not listed. Hidden files and directories
-are often configurations that would otherwise clutter the directory listing making it hard to locate the
+The "-a~ option instructs ~ls~ to also list "hidden" files
+and directories. Hidden files or directories start with a
+"." and are normally not listed. Hidden files and
+directories are often configurations that would otherwise
+clutter the directory listing making it hard to locate the
 interesting content.
 
 * Absolute and relative paths
 - Absolute path: =/home/Nelle/Desktop/=
-- Relative path: =/Desktop/shell-lesson-data/= (relative to the current working directory).
+- Relative path: =/Desktop/shell-lesson-data/= (relative to
+  the current working directory).
 
 ** Exercise
 *** Tasks
-Starting from =/Users/nelle/data=, which of the following commands could Nelle use to navigate to her home directory, which is =/Users/nelle==?
+Starting from =/Users/nelle/data=, which of the following
+commands could Nelle use to navigate to her home directory,
+which is =/Users/nelle==?
 
 1. ~cd .~
 2. ~cd /~
@@ -160,7 +181,8 @@ Starting from =/Users/nelle/data=, which of the following commands could Nelle u
 * Relative path resolution
 ** Exercise
 *** Task
-Using the filesystem diagram below, if ~pwd~ displays =/Users/thing=, what will ~ls -F ../backup~ display?
+Using the filesystem diagram below, if ~pwd~ displays
+=/Users/thing=, what will ~ls -F ../backup~ display?
 
 1. ~../backup: No such file or directory~
 2. ~2012-12-01 2013-01-08 2013-01-27~
@@ -175,9 +197,9 @@ Using the filesystem diagram below, if ~pwd~ displays =/Users/thing=, what will 
 * ~ls~ reading comprehension
 ** Exercise
 *** Task
-Using the filesystem diagram below, if pwd displays /Users/backup, and -r tells
-ls to display things in reverse order, what command(s) will result in the
-following output:
+Using the filesystem diagram below, if pwd displays
+/Users/backup, and -r tells ls to display things in reverse
+order, what command(s) will result in the following output:
 #+begin_example shell
 pnas_sub/ pnas_final/ original/
 #+end_example
@@ -207,15 +229,25 @@ can be broken down as
 - ~ls north-pacific-gyre~ -> tab completion ~ls nor[Tab]~
 
 * Take home
-    - The file system is responsible for managing information on the disk.
-    - Information is stored in files, which are stored in directories (folders).
-    - Directories can also store other directories, which then form a directory tree.
+    - The file system is responsible for managing
+      information on the disk.
+    - Information is stored in files, which are stored in
+      directories (folders).
+    - Directories can also store other directories, which
+      then form a directory tree.
     - ~pwd~ prints the user’s current working directory.
-    - ~ls PATH~ prints a listing of a specific file or directory; ls on its own lists the current working directory.
+    - ~ls PATH~ prints a listing of a specific file or
+      directory; ls on its own lists the current working
+      directory.
     - ~cd PATH~ changes the current working directory.
     - Most commands take options that begin with a single -.
-    - Directory names in a path are separated with / on Unix, but \ on Windows.
-    - =/= on its own is the root directory of the whole file system.
-    - An absolute path specifies a location from the root of the file system.
-    - A relative path specifies a location starting from the current location.
-    - =.= on its own means ‘the current directory’; =..= means ‘the directory above the current one’.
+    - Directory names in a path are separated with / on
+      Unix, but \ on Windows.
+    - =/= on its own is the root directory of the whole file
+      system.
+    - An absolute path specifies a location from the root of
+      the file system.
+    - A relative path specifies a location starting from the
+      current location.
+    - =.= on its own means ‘the current directory’; =..=
+      means ‘the directory above the current one’.
